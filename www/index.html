@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Candy Crush</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(160deg, #ff70a6, #845ec2);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+}
+
+header {
+  padding: 25px 10px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 5px;
+}
+
+.score-box {
+  background: white;
+  color: #8e44ad;
+  margin: 10px auto;
+  padding: 15px;
+  width: 85%;
+  max-width: 350px;
+  border-radius: 18px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.game-area {
+  background: #ffffff;
+  color: #8e44ad;
+  width: 92%;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 22px;
+  box-shadow: 0 8px 20px #54206a66;
+}
+
+
+.candy {
+  aspect-ratio: 1;
+  border-radius: 28%;
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #ff8ac5 18%,
+    #ed2585 55%,
+    #9c0750 100%
+  );
+  box-shadow:
+    inset 3px 3px 5px #ffffffaa,
+    inset -4px -5px 7px #72003888,
+    0 4px 5px #3d164c66;
+  font-size: clamp(16px, 6vw, 30px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  text-shadow: 1px 2px 3px #0005;
+}
+
+.candy:active {
+  transform: scale(0.88);
+}
+}
+
+.candy {
+  aspect-ratio: 1;
+  border-radius: 12px;
+  background: #eee;
+  font-size: clamp(16px, 6vw, 30px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+footer {
+  padding: 20px;
+  font-size: 14px;
+}
+.candy-board {
+  touch-action: none; display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:5px; width:100%; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🍬 Candy Crush 🍭</h1>
+  <p>Match candies and have fun!</p>
+</header>
+
+<div class="score-box">
+  ⭐ Score: 0
+</div>
+
+<div class="game-area">
+  <h2>Your Candy Board</h2>
+  <div class="candy-board" id="candyBoard"></div>
+</div>
+
+<footer>
+  Made with ❤️ and lots of candy!
+</footer>
+
+  
+
+<script src="game.js"></script></body>
+</html>
